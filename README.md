@@ -1,21 +1,11 @@
 # About this project
 
-Single page application which build on React.
+Resume on React.
 
-The main goal of this project was to study the React, PWA and deploy on a hosting.
+## Run on local
 
-## Demo
+```
+docker build -t resume .
 
-![Farmers Market Finder - Animated gif demo](demo/demo.gif)
-
-## Technologies Used
-
-- PHP
-- JavaScript
-- ES6 +
-- React
-- React-router
-- React-hook-form
-- Scss
-- HTML5
-- PWA
+docker run -d -p 3000:3000 resume # http://localhost:3000/
+```
